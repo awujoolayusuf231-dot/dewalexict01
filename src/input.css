@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-cloud font-body text-charcoal antialiased; }
+  h1, h2, h3, h4 { @apply font-heading; }
+  :focus-visible { @apply outline-2 outline-offset-4 outline-bluebrand; }
+}
+
+@layer components {
+  .container-site { @apply mx-auto w-[calc(100%-32px)] max-w-[1180px] md:w-[calc(100%-48px)]; }
+  .button-primary { @apply inline-flex min-h-[52px] items-center justify-center gap-3 rounded-md bg-bluebrand px-5 text-sm font-bold text-white transition hover:bg-[#2749B4]; }
+  .button-orange { @apply inline-flex min-h-[52px] items-center justify-center gap-3 rounded-md bg-orangebrand px-5 text-sm font-bold text-white transition hover:bg-[#E85A32]; }
+  .button-secondary { @apply inline-flex min-h-[52px] items-center justify-center gap-3 rounded-md border border-white/25 px-5 text-sm font-bold text-white transition hover:border-white/60; }
+}
+
+header a:has(> img[src*="aderova-digital-logo"]) {
+  background-color: #FFFFFF;
+  padding: 6px 10px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .14);
+}
