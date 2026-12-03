@@ -16,9 +16,34 @@
   .button-secondary { @apply inline-flex min-h-[52px] items-center justify-center gap-3 rounded-md border border-white/25 px-5 text-sm font-bold text-white transition hover:border-white/60; }
 }
 
-header a:has(> img[src*="aderova-digital-logo"]) {
+header a:has(> img[src*="aderova-digital-logo"]),
+footer a:has(> img[src*="aderova-digital-logo"]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background-color: #FFFFFF;
-  padding: 6px 10px;
+  padding: 4px;
   border-radius: 6px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, .14);
+}
+
+header a:has(> img[src*="aderova-digital-logo"]) > img {
+  width: auto;
+  height: 56px;
+  max-width: 88px;
+  object-fit: contain;
+}
+
+footer a:has(> img[src*="aderova-digital-logo"]) > img {
+  width: auto;
+  height: 52px;
+  max-width: 82px;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  header a:has(> img[src*="aderova-digital-logo"]) > img {
+    height: 60px;
+    max-width: 94px;
+  }
 }
